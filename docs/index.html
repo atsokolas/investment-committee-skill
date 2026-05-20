@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Investment Committee Skill</title>
+    <style>
+      :root {
+        color-scheme: dark;
+        --bg: #050605;
+        --panel: #11130f;
+        --ink: #f2eedb;
+        --muted: #a7a28d;
+        --accent: #e2ff52;
+        --line: rgba(242, 238, 219, 0.16);
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        min-height: 100vh;
+        background:
+          radial-gradient(circle at 76% 0%, rgba(226, 255, 82, 0.18), transparent 32%),
+          linear-gradient(180deg, #0a0b09 0%, var(--bg) 48%, #030403 100%);
+        color: var(--ink);
+        font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        line-height: 1.5;
+      }
+      main {
+        width: min(1040px, calc(100vw - 32px));
+        margin: 0 auto;
+        padding: 72px 0 56px;
+      }
+      .eyebrow {
+        color: var(--accent);
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        font-size: 12px;
+        letter-spacing: 0.18em;
+        text-transform: uppercase;
+      }
+      h1 {
+        max-width: 860px;
+        margin: 18px 0 20px;
+        font-size: clamp(44px, 8vw, 92px);
+        line-height: 0.92;
+        letter-spacing: -0.04em;
+      }
+      .deck {
+        max-width: 720px;
+        color: var(--muted);
+        font-size: 20px;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 16px;
+        margin-top: 48px;
+      }
+      .card {
+        border: 1px solid var(--line);
+        background: rgba(17, 19, 15, 0.78);
+        padding: 22px;
+        min-height: 180px;
+      }
+      .card h2 {
+        margin: 0 0 12px;
+        font-size: 18px;
+      }
+      .card p, li {
+        color: var(--muted);
+      }
+      code {
+        color: var(--accent);
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      }
+      .links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-top: 32px;
+      }
+      a {
+        color: var(--ink);
+      }
+      .button {
+        display: inline-flex;
+        align-items: center;
+        min-height: 44px;
+        padding: 0 16px;
+        border: 1px solid rgba(226, 255, 82, 0.52);
+        color: var(--accent);
+        text-decoration: none;
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        font-size: 13px;
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+      }
+      @media (max-width: 820px) {
+        main { padding-top: 44px; }
+        .grid { grid-template-columns: 1fr; }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <div class="eyebrow">Codex Skill</div>
+      <h1>Investment Committee</h1>
+      <p class="deck">
+        A reusable portfolio-review workflow for pressure-testing holdings, classifying businesses,
+        mapping bottlenecks, exposing evidence gaps, and producing a concrete action agenda.
+      </p>
+
+      <div class="links">
+        <a class="button" href="../SKILL.md">Read Skill</a>
+        <a class="button" href="../references/committee-model.md">Committee Model</a>
+      </div>
+
+      <section class="grid">
+        <article class="card">
+          <h2>Portfolio Questions</h2>
+          <p>Starts with capital at risk: concentration, regime exposure, stale underwriting, missing models, and unresolved decisions.</p>
+        </article>
+        <article class="card">
+          <h2>Business Species</h2>
+          <p>Classifies each holding before valuation: platform, trust engine, float machine, bottleneck supplier, commodity cycle, or unknown.</p>
+        </article>
+        <article class="card">
+          <h2>Next Actions</h2>
+          <p>Converts debate into work: refresh coverage, build models, prep catalysts, close decision logs, or revisit size.</p>
+        </article>
+      </section>
+
+      <section class="card" style="margin-top:16px">
+        <h2>Default Prompt</h2>
+        <p><code>Use $investment-committee to pressure-test my portfolio and produce the next investment committee agenda.</code></p>
+      </section>
+    </main>
+  </body>
+</html>

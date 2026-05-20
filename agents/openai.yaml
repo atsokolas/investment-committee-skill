@@ -1,0 +1,4 @@
+interface:
+  display_name: "Investment Committee"
+  short_description: "Portfolio debate and decision review"
+  default_prompt: "Use $investment-committee to pressure-test my portfolio and produce the next investment committee agenda."
